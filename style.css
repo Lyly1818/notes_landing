@@ -1,0 +1,23 @@
+/*
+Theme Name: Notes Landing
+Theme URI: https://github.com/yourusername/notes-landing
+Author: Your Name
+Author URI: https://yourwebsite.com
+Description: A modern and responsive WordPress landing page theme for note-taking and productivity applications. Features a clean design, responsive layout, WooCommerce support, accessibility features, and SEO optimization. Perfect for application landing pages.
+Version: 0.0.1
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.1
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: notes-landing
+Tags: one-column, custom-menu, featured-images, footer-widgets, translation-ready, block-styles, wide-blocks, accessibility-ready, e-commerce
+
+Notes Landing WordPress Theme, Copyright 2024
+Notes Landing is distributed under the terms of the GNU GPL.
+
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned with others.
+*/
+
+/* Additional CSS from templatemo-scholar.css will be loaded via functions.php */
